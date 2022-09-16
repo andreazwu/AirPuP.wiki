@@ -8,9 +8,10 @@ store = {
 
   session: {
     id,
+    username,
+    email,
     firstName,
-    lastName,
-    email
+    lastName
   },
 
   spots: {
