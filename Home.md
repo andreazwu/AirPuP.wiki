@@ -1,8 +1,9 @@
-Welcome to the AirBnB-clone wiki!
+## Redux Store Shape
 
-## Redux Store Shape:
+***
 
-store = {
+
+`store = {
   session: {
     id,
     firstName,
@@ -113,4 +114,8 @@ store = {
       optionalOrderedList: []
     }
   }
-}
+}`
+
+
+
+
