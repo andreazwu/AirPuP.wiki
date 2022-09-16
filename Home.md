@@ -3,14 +3,12 @@ Welcome to the AirBnB-clone wiki!
 ## Redux Store Shape:
 
 store = {
-
   session: {
     id,
     firstName,
     lastName,
     email
   },
-
   spots: {
     allSpots: {
       [spotId]: {
@@ -30,7 +28,6 @@ store = {
       },
       optionalOrderedList: []
     },
-
     singleSpot: {
       id,
       ownerId,
@@ -59,9 +56,7 @@ store = {
       }
     }
   },
-  
   reviews: {
-
     spot: {
       [reviewId]: {
            id,
@@ -83,7 +78,6 @@ store = {
       },
       optionalOrderedList: []
     },
-
     user: {
       [reviewId]: {
         id,
