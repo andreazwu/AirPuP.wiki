@@ -6,5 +6,5 @@ Spots & Reviews - CRUD; possible Bookings
 ### **Scorecard**: 
 -TBD-
 
-### **Live Link**: 
+### **Live Site**: 
 https://andrea-airbnb.herokuapp.com/
