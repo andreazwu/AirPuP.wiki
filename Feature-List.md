@@ -8,7 +8,7 @@
 * View all spots
 * View single spot
 * Signed in user can:
-> View my spots
+** View my spots
 > Edit my spots
 > Delete my spots
 
