@@ -16,7 +16,7 @@
 ## Reviews
 * View all reviews of a spot
 * Signed in user can:
->* Add a review to a spot they don't own
+>* Add a review to a spot I don't own
 >* Add optional image to the review
 >* View my reviews
 >* Delete my review
