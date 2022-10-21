@@ -1,7 +1,7 @@
 ## **Clone**: AirBnB
 
 ### **Features**: 
-Spots & Reviews - CRUD; possible Bookings
+Spots CRUD & Reviews CRD
 
 ### **Scorecard**: 
 https://docs.google.com/spreadsheets/d/1LsDf_F1f8ZjgDEcJOBSfUxo2yiy22t56Fhwyx-gW7nw/edit?usp=sharing
